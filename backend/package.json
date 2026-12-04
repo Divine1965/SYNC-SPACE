@@ -1,0 +1,28 @@
+{
+  "name": "syncspace-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.3",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.4.0",
+    "socket.io-client": "^4.8.4"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}
